@@ -1,0 +1,1 @@
+# proyek-akhir-fundamental-analisis-data
